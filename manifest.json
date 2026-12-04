@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Sikkim Trip Helper by NE Taxi",
+  "short_name": "Sikkim Trip Helper",
+  "version": "1.0.0",
+  "description": "Is Nathula open today? See Nathula open days and which Sikkim and Darjeeling places need a permit, from NE Taxi, Gangtok.",
+  "homepage_url": "https://ne.cab/?utm_source=chrome_extension&utm_medium=referral",
+  "action": { "default_popup": "popup.html", "default_title": "Sikkim Trip Helper" },
+  "icons": { "16": "icon16.png", "48": "icon48.png", "128": "icon128.png" }
+}
