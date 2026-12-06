@@ -1,5 +1,7 @@
 # Sikkim Trip Helper
 
+![Sikkim Trip Helper popup](docs/screenshot.png)
+
 A small Chrome extension for people planning a trip to Sikkim and Darjeeling. Click the icon to see:
 
 - Whether Nathula Pass is open to tourists today and on each of the next six days. Nathula is closed on Mondays and Tuesdays.
