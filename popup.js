@@ -1,6 +1,6 @@
-/* Nathula is closed to tourists on Mondays (1) and Tuesdays (2), India time. */
+/* Nathula is closed to tourists on Mondays (1), India time. */
 (function () {
-  var CLOSED = [1, 2];
+  var CLOSED = [1];
   var names = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
   var now = new Date(Date.now() + (330 + new Date().getTimezoneOffset()) * 60000); // IST
   var list = document.getElementById('days');

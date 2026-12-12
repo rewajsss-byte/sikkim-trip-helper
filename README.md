@@ -4,7 +4,7 @@
 
 A small Chrome extension for people planning a trip to Sikkim and Darjeeling. Click the icon to see:
 
-- Whether Nathula Pass is open to tourists today and on each of the next six days. Nathula is closed on Mondays and Tuesdays.
+- Whether Nathula Pass is open to tourists today and on each of the next six days. Nathula is closed on Mondays.
 - Which places need a protected area permit for Indian visitors, and which need none.
 - Links to current guides on permits, the best time for North Sikkim and the road from Bagdogra to Gangtok.
 
