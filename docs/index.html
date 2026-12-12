@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Is Nathula Pass Open Today? Sikkim Trip Helper</title>
+<meta name="description" content="Nathula Pass is closed to tourists on Mondays and open Tuesday to Sunday, subject to weather and permits. See the next seven days and which Sikkim places need a permit.">
+<link rel="icon" href="logo-240.png">
+<style>
+:root{--ink:#1d2a24;--muted:#5b6b63;--line:#dde5e0;--bg:#f7f9f8;--ok:#1f7a4d;--no:#b3261e;--accent:#0f5c3c}
+*{box-sizing:border-box}body{margin:0;font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--bg)}
+main{max-width:720px;margin:0 auto;padding:32px 16px 48px}
+h1{font-size:1.9rem;line-height:1.25;margin:0 0 8px}h2{font-size:1.25rem;margin:32px 0 8px}
+p{margin:0 0 12px}.muted{color:var(--muted)}a{color:var(--accent)}
+ul.days{list-style:none;padding:0;margin:12px 0;background:#fff;border-radius:10px}
+ul.days li{display:flex;justify-content:space-between;padding:10px 14px;border-bottom:1px solid var(--line)}ul.days li:last-child{border:0}
+.open{color:var(--ok);font-weight:600}.closed{color:var(--no);font-weight:600}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:10px;overflow:hidden}
+td,th{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line)}tr:last-child td{border:0}
+footer{margin-top:40px;font-size:.9rem;color:var(--muted)}
+</style>
+</head>
+<body>
+<main>
+<h1>Is Nathula Pass open today?</h1>
+<p>Nathula Pass is closed to tourists on Mondays and open Tuesday to Sunday, subject to weather and permits. Snow or a halt on permits can close the road on an open day, most often from December. Nathula is for Indian nationals only.</p>
+
+<h2>The next seven days (India time)</h2>
+<ul class="days" id="days"></ul>
+<p class="muted">Tsomgo Lake and Baba Mandir, on the same road, are often open when Nathula is not. Full detail: <a href="https://ne.cab/guides/nathula-pass-open-days/">Nathula Pass open days and permits</a>.</p>
+
+<h2>Which places need a permit</h2>
+<table>
+<tr><th>Places</th><th>Indian visitors</th></tr>
+<tr><td>Gangtok, Pelling, Namchi, Ravangla</td><td>No permit</td></tr>
+<tr><td>Darjeeling, Kalimpong, Mirik</td><td>No permit</td></tr>
+<tr><td>Tsomgo Lake, Baba Mandir, Nathula</td><td>Protected area permit</td></tr>
+<tr><td>Zuluk and the Old Silk Route</td><td>Protected area permit</td></tr>
+<tr><td>Lachung, Yumthang, Lachen, Gurudongmar</td><td>Protected area permit</td></tr>
+</table>
+<p class="muted">Foreign nationals need a Restricted Area Permit to enter Sikkim. All rules: <a href="https://ne.cab/permits/">Sikkim and North East permits</a>.</p>
+
+<h2>Planning the trip</h2>
+<ul>
+<li><a href="https://ne.cab/guides/bagdogra-to-gangtok-road/">Bagdogra to Gangtok by road: 123 km, 4 to 5 hours</a></li>
+<li><a href="https://ne.cab/guides/best-time-north-sikkim/">Best time to visit North Sikkim</a></li>
+<li><a href="https://ne.cab/sikkim-tour-packages/">Sikkim tour packages with a private car and driver</a></li>
+<li><a href="https://ne.cab/gangtok-taxi/">Gangtok taxi service</a></li>
+</ul>
+
+<h2>The Chrome extension</h2>
+<p>Sikkim Trip Helper puts the same seven-day check in your browser toolbar. It makes no network requests and collects no data. Source code: <a href="https://github.com/rewajsss-byte/sikkim-trip-helper">GitHub</a>.</p>
+
+<footer>Made by <a href="https://ne.cab/">NE Taxi</a>, a travel company in Gangtok, Sikkim, operating since 2013.</footer>
+</main>
+<script>
+(function(){var CLOSED=[1];var names=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+var now=new Date(Date.now()+(330+new Date().getTimezoneOffset())*60000);var list=document.getElementById('days');
+for(var i=0;i<7;i++){var d=new Date(now.getFullYear(),now.getMonth(),now.getDate()+i);var shut=CLOSED.indexOf(d.getDay())!==-1;
+var label=i===0?'Today':i===1?'Tomorrow':names[d.getDay()];var li=document.createElement('li');
+var a=document.createElement('span');a.textContent=label+', '+d.getDate()+' '+d.toLocaleString('en-IN',{month:'short'});
+var b=document.createElement('span');b.className=shut?'closed':'open';b.textContent=shut?'Closed':'Open day';li.appendChild(a);li.appendChild(b);list.appendChild(li);}})();
+</script>
+</body>
+</html>
